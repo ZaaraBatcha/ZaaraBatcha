@@ -22,10 +22,7 @@ Programmed microcontrollers using Arduino and C++ to control motor speed and dir
 
 ## Technical Skills
 **Programming Languages:** Python, Java, HTML, CSS, JavaScript, SQL
-
 **Technologies and tools:** Jira, Bootstrap, ElevenLabs API, Web Speech API, OpenCode, GitHub
-
 **Libraries:** Matplotlib, NumPy, Pygame, Tailwind CSS, os, sys, PIL
-
 **Skills:** Web Development, Game Development, Project Portfolio Management, API, CAD, Object-oriented Programming, Data Structures and Algorithms
 
