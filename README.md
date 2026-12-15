@@ -1,6 +1,6 @@
 ## Zaara Batcha
 
-I'm a first year Artificial Intelligence MSci student at King's College London, interested in AI research, machine learning and software engineering.
+I'm a first year **Artificial Intelligence** MSci student at King's College London, interested in **AI research, machine learning and software engineering**.
 
 **Semester 1 modules:**
 - Logic and Knowledge Representation
